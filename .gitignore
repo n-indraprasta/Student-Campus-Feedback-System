@@ -1,0 +1,3 @@
+scfs-backend/uploads/*
+!scfs-backend/uploads/.htaccess
+.DS_Store
